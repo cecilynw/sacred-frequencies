@@ -1,10 +1,16 @@
 {
-  "last_check": "2026-12-02 08:04 UTC",
+  "last_check": "2026-12-03 08:01 UTC",
   "status": "synced",
   "files": [
     "functions/sacredApp.ts",
     "functions/serveProtocol.ts",
     "exports/sacred_app_full.html"
   ],
-  "github_commit": "9458088"
+  "github_commit": "2d9abfa",
+  "verification": {
+    "live_sacredApp_md5": "119b00b739206241ca34da90911be942",
+    "local_html_md5": "119b00b739206241ca34da90911be942",
+    "match": true,
+    "checks": "40 tracks, 1 script tag, home active without JS, ensureTone present, no readTextFile"
+  }
 }
