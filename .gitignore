@@ -10,3 +10,8 @@ venv/
 .pub-cache/
 Pods/
 DerivedData/
+*.log
+CMakeFiles/
+.buildozer/
+# Chrome downloads on-device ML models here, inside any browser profile an agent keeps in the workspace
+optimization_guide_model_store/
