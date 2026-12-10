@@ -1,18 +1,17 @@
 {
-  "last_check": "2026-12-09 08:04 UTC",
+  "last_check": "2026-12-10 08:05 UTC",
   "status": "synced",
   "files": [
     "functions/sacredApp.ts",
     "functions/serveProtocol.ts",
     "exports/sacred_app_full.html"
   ],
-  "github_commit": "52cfa33afbb5c047d2d6457f2ba1312883aaa01e",
+  "github_commit": "776449d6c2f55bd3010dee30e21e73ac5173e041",
   "verification": {
     "live_sacredApp_md5": "119b00b739206241ca34da90911be942",
     "local_html_md5": "119b00b739206241ca34da90911be942",
     "local_sacredApp_ts_md5": "1727886e8bad94d18fcf27c116aebc59",
     "live_protocol_html_md5": "76705c1760edb98c6d18e79759fd5c6c",
-    "embedded_protocol_html_md5": "76705c1760edb98c6d18e79759fd5c6c",
     "local_protocol_ts_md5": "06fd5d3dff342b1845a4d0940b214450",
     "github_files_match_local": true,
     "match": true,
