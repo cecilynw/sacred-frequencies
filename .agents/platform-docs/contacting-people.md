@@ -73,6 +73,10 @@ determine which route works.
   Trusted-caller entries control inbound access: never add someone merely to call them.
   Report dialing only when the tool confirms it, and obtain the outcome from the call
   result/history. A successful tool response alone does not prove a call was placed.
+- **Conference calls:** offer to call the third party first, then invite the verified owner
+  (press 1 to join) from the live session. Preserve this request in delegated goals/context.
+  Existing calls cannot be merged; explain dialing blockers separately, without claiming
+  conferences are impossible.
 - **A call that was not placed:** `make_phone_call` names a reason when the phone provider
   refuses a dial. `destination_country_not_enabled`: calls to that country are not enabled
   on the platform's phone service and the owner cannot change that; say calls there are
