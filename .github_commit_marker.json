@@ -1,12 +1,12 @@
 {
-  "last_check": "2026-12-11 08:04 UTC",
+  "last_check": "2026-12-12 08:04 UTC",
   "status": "synced",
   "files": [
     "functions/sacredApp.ts",
     "functions/serveProtocol.ts",
     "exports/sacred_app_full.html"
   ],
-  "github_commit": "c3982ac20f318862ac714471869a461605250726",
+  "github_commit": "3de1e2e",
   "verification": {
     "live_sacredApp_md5": "119b00b739206241ca34da90911be942",
     "local_html_md5": "119b00b739206241ca34da90911be942",
@@ -15,7 +15,7 @@
     "local_protocol_ts_md5": "06fd5d3dff342b1845a4d0940b214450",
     "github_files_match_local": true,
     "match": true,
-    "checks": "40 tracks, 1 script tag, home page visible in markup via class page active (no JS needed), ensureTone present, no readTextFile, no CDN, live sacredApp 200/84952 bytes, live protocol 200/57491 bytes",
+    "checks": "40 tracks, 1 script tag, home page visible via .page.active on #page-home (no JS needed), ensureTone present (16 refs), no readTextFile, no CDN/Tone.js, live sacredApp 200/84952 bytes, live protocol 200/57491 bytes",
     "live_http": "sacredApp 200 / 84952 bytes, serveProtocol 200 / 57491 bytes"
   }
 }
