@@ -6,7 +6,7 @@
     "functions/serveProtocol.ts",
     "exports/sacred_app_full.html"
   ],
-  "github_commit": "pending-push",
+  "github_commit": "60d7cf9",
   "verification": {
     "live_sacredApp_md5": "119b00b739206241ca34da90911be942",
     "local_html_md5": "119b00b739206241ca34da90911be942",
