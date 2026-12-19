@@ -1,12 +1,12 @@
 {
-  "last_check": "2026-12-17 08:03 UTC",
+  "last_check": "2026-12-19 08:03 UTC",
   "status": "synced",
   "files": [
     "functions/sacredApp.ts",
     "functions/serveProtocol.ts",
     "exports/sacred_app_full.html"
   ],
-  "github_commit": "47d90d7",
+  "github_commit": "pending-push",
   "verification": {
     "live_sacredApp_md5": "119b00b739206241ca34da90911be942",
     "local_html_md5": "119b00b739206241ca34da90911be942",
@@ -14,13 +14,9 @@
     "live_protocol_html_md5": "76705c1760edb98c6d18e79759fd5c6c",
     "local_protocol_ts_md5": "06fd5d3dff342b1845a4d0940b214450",
     "github_files_match_local": true,
-    "git_blobs": {
-      "functions/sacredApp.ts": "e4ff8b178740a39945ec19b50bb9208a3fc8e3fe",
-      "functions/serveProtocol.ts": "5ba388df5bf855968e0d3d0e0eacb9132a0ce3a4",
-      "exports/sacred_app_full.html": "c198fed7a8fe73d084a3f882cc1d32c563e464fe"
-    },
     "match": true,
     "checks": "40 tracks, 1 script tag, .page.active{display:block} x1, ensureTone present, function go( present, no readTextFile, no CDN/Tone.js, Deno.serve present, live sacredApp 200/84952 bytes, live protocol 200/57491 bytes",
-    "live_http": "sacredApp 200 / 84952 bytes, serveProtocol 200 / 57491 bytes"
+    "live_http": "sacredApp 200 / 84952 bytes, serveProtocol 200 / 57491 bytes",
+    "note": "No CSS rule '#page-home{display:block}' present; home renders via <div class=\"page active\" id=\"page-home\"> markup. Unchanged from prior sync."
   }
 }
