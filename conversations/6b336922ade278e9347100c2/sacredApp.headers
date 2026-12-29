@@ -1,0 +1,19 @@
+HTTP/2 200 
+date: Tue, 29 Dec 2026 08:04:42 GMT
+content-type: text/html; charset=utf-8
+cache-control: no-cache
+x-render-origin-server: uvicorn
+x-request-id: ae3de223-656a-4f7a-8d02-bc5c46e0c3ec
+content-security-policy: script-src 'none'; object-src 'none';
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+referrer-policy: strict-origin-when-cross-origin
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=E3Owg1MWoCD60mGOgVrvRcS2na8IWmlkPJjSGqmcb0boWmduvP2Mg1dHfJq6bZMC3Q7vDssPT1ut6lCYUmXmdSfjFIzkwaGCO9F27%2BZOMNj%2FJyGRsEtzQV4fTBivWY%2F6Veh6DjK%2FCtQxPS17fcACaiqsT4aoCOzgbUboaSeufKJF8A%3D%3D"}]}
+rndr-id: 7a60cb5a-52ad-44b3
+server: cloudflare
+strict-transport-security: max-age=31536000
+vary: Accept-Encoding
+via: 1.1 Caddy
+cf-cache-status: DYNAMIC
+cf-ray: a7174ba28f19de9b-EWR
+alt-svc: h3=":443"; ma=86400
+
